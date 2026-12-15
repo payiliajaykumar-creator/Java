@@ -1,58 +1,43 @@
 # Java Learning Repository
 
-A structured collection of Java practice programs covering core Java concepts. This repository documents my learning and hands-on practice as I build a strong foundation for Java development.
+A collection of hands-on Java programs and exercises covering Core Java fundamentals. This repository records my learning progress and practical work as I develop my Java programming skills.
 
-## Topics Covered
+## Topics
 
-The original Eclipse source files are preserved in `src/com/ajay/`. The index below groups them by learning topic so they are easier to explore without breaking the existing Eclipse project or changing any program.
+The original source files remain in `src/com/ajay/`. They are grouped below by topic for easier navigation.
 
-### 1. Java Basics
-- `Ajay.java`
-- `demo.java`, `demo1.java`
-- `identifers.java`
-- `method.java`, `methodcalling.java`
-- `methodwithparameter.java`, `methodwithparameter1.java`
-- `methodwithreturn.java`, `methgodwithretuentype.java`
-- `foreachloop.java`
-- `evenorodd.java`, `divisiontest.java`
-- `factorial.java`, `factorialnumber.java`
-- `maximumnumber.java`, `sumofnumbers.java`
+### Java Fundamentals
+- Variables, identifiers, operators and basic syntax
+- Methods, method parameters and return types
+- Conditional statements and loops
+- Number exercises: even/odd, factorial, maximum number and sum of numbers
 
-### 2. Object-Oriented Programming (OOP)
-- `object.java`
-- `student.java`, `student12.java`, `student123.java`, `Student1.java`
-- `employee1.java`, `Employee.java`, `Employ.java`
-- `encapsulation.java`, `encapsulation1.java`
-- `inheritance.java`, `inheritance1.java`, `inheritance12.java`
-- `overload.java`, `overload1.java`
-- `methodoveriding.java`, `methodoveriding1.java`
-- `constuctor.java`, `supercons.java`
-- `animal.java`, `car.java`, `mobile.java`, `mobile1.java`
-- `bank.java`, `bankaccount.java`, `bankcheck.java`, `productdetails.java`
+### Object-Oriented Programming
+- Classes and objects
+- Constructors and the `super` keyword
+- Encapsulation
+- Inheritance
+- Method overloading and overriding
+- Practice examples using students, employees, vehicles and banking
 
-### 3. Arrays and Number Practice
-- `calcultesaqure.java`
+### Collections Framework
+- ArrayList
+- LinkedList and other collection practice
+- Iterator
+- HashSet
+- Collection traversal and removal exercises
 
-### 4. Collections Framework
-- `Collection.java`, `Collection2.java`
-- `Collection2.java`, `Collection3.java`, `Collection4.java`, `Collection5.java`, `Collection6.java`, `Collection7.java`, `Collection8.java`, `Collection9.java`
-- `Collection11.java`, `Collection12.java`, `Collection13.java`, `Collection14.java`
-- `Collections2.java`
-- `CollectionIterator10.java`, `CollectionIterator14.java`
-- `arrylist.java`, `arrylist1.java`, `arrylist12.java`
-- `hash.java`, `hashset.java`
+### Exception Handling
+- try-catch and exception practice
+- Custom exceptions
+- Insufficient balance examples
 
-### 5. Exception Handling
-- `Exception1.java`, `Exception123.java`
-- `exception.java`, `exception12.java`, `exception1234.java`, `exception12345.java`, `excreption1.java`
-- `InsufficientBalanceException.java`, `insfficentbalanceException.java`
-
-## Project Structure
+## Repository Layout
 
 ```
 Java/
 ├── src/
-│   ├── com/ajay/       # Existing Java practice programs
+│   ├── com/ajay/       # Java practice programs
 │   └── module-info.java
 ├── .gitignore
 ├── .project            # Eclipse project configuration
@@ -60,28 +45,27 @@ Java/
 └── README.md
 ```
 
-## How to Run
+> The programs are currently kept in the original Eclipse package to preserve the existing project and avoid breaking class/package references. The topic sections above act as a learning index.
 
-1. Clone the repository:
+## Run the Programs
+
+1. Clone this repository:
    ```bash
    git clone https://github.com/payiliajaykumar-creator/Java.git
    ```
-2. Import the cloned folder into Eclipse as an existing Java project.
-3. Open a program under `src/com/ajay/`.
-4. Run the class containing the `main` method.
+2. In Eclipse, import the folder as an existing Java project.
+3. Open a class under `src/com/ajay/`.
+4. Run the class that contains the `main` method.
 
-You can also compile and run an individual class from a terminal after configuring the Java Development Kit (JDK).
+You can also compile and run individual classes using a configured JDK.
 
 ## Tools
-- Java (JDK)
+- Java JDK
 - Eclipse IDE
 - Git and GitHub
 
-## Learning Approach
+## About
+I use this repository to practise Java concepts through small programs and exercises. Some files are beginner-level experiments; they are learning exercises rather than production applications.
 
-Programs are added as I study each topic. Some files are small exercises and demonstrations rather than production-ready applications. The repository is intended to show learning progress and provide a place to revisit core Java concepts.
-
-## Author
-
-**Ajay Kumar**  
-GitHub: [payiliajaykumar-creator](https://github.com/payiliajaykumar-creator)
+**Author:** Ajay Kumar  
+**GitHub:** [payiliajaykumar-creator](https://github.com/payiliajaykumar-creator)
