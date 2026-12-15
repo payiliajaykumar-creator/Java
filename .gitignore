@@ -1,1 +1,19 @@
+# Java / Eclipse build output
 /bin/
+/out/
+/target/
+
+# Compiled Java files
+*.class
+
+# Logs
+*.log
+
+# IDE metadata (keep Eclipse project configuration tracked)
+# .project
+# .classpath
+# .settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
